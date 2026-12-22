@@ -1,20 +1,27 @@
-# British-Airways-Analysis-Dashboard
+# British Airways Reviews Dashboard
 
-Dashboard Link: https://public.tableau.com/app/profile/rahul.tanikanti/viz/BristishAirwaysReviewMar2016-Oct2023/Dashboard1
+An interactive Tableau dashboard that explores 1,324 British Airways customer reviews from March 2016 to October 2023.
 
-## Overview
-This project presents a comprehensive analysis of British Airways customer reviews collected between March 2016 and October 2023. The interactive dashboard created using Tableau provides valuable insights into customer satisfaction levels, common complaints, service quality, and overall performance of British Airways over the specified period.
+**[Open the live dashboard](https://public.tableau.com/app/profile/rahul.tanikanti/viz/BristishAirwaysReviewMar2016-Oct2023/Dashboard1)**
 
-## Objectives
-- **Understand customer satisfaction trends** over time.
-- **Identify common areas of complaints and praises**.
-- **Assess the performance** of British Airways across different routes and classes.
-- **Provide actionable insights** to improve service quality and customer experience.
-  
-## Dashboard Features
-- **Overall Satisfaction Overview**: Displays average ratings and trends over the selected time frame.
-- **Sentiment Analysis**: Breakdown of positive, neutral, and negative reviews.
-- **Category-wise Performance**: Analysis of different service aspects like seating comfort, staff service, food quality, etc.
-- **Geographical Insights**: Visual representation of reviews based on flight routes and destinations.
-- **Time-Series Analysis**: Observes how customer satisfaction has evolved over months and years.
-- **Filter and Drill-Down Options**: Interactive filters to explore data by date, class, route, and more.
+## What it shows
+
+- **Average scores** for seven ratings: overall, cabin staff service, entertainment, food and beverages, ground service, seat comfort and value for money
+- **Ratings by month**, to see how scores change over time
+- **Ratings by country**, on a world map
+- **Ratings by aircraft**, next to the number of reviews behind each score
+
+You can switch between ratings and filter by date, traveller type, seat type, aircraft and continent.
+
+## What I found
+
+- The average overall rating is 4.2.
+- The Boeing 747-400 has the highest average overall rating (4.7, from 97 reviews).
+- The A321 has the lowest (3.6, from 63 reviews).
+- Monthly averages swing widely, so a single month should be read with care.
+
+Some aircraft have far fewer reviews than others, so small differences between them may not mean much.
+
+## Built with
+
+Tableau Public
